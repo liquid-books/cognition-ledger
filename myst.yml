@@ -88,6 +88,8 @@ project:
           title: "Appendix D: The Formulas, Worked Through"
         - file: chapters/appendix-e-glossary.md
           title: "Appendix E: Glossary"
+        - file: chapters/appendix-f-busier-paradox.md
+          title: "Appendix F: The Busier Paradox"
 
 site:
   template: book-theme

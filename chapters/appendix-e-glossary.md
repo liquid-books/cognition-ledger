@@ -30,6 +30,8 @@ Every term the Cognition Ledger uses, in alphabetical order. Where a term has a 
 
 **AI Value Stream Mapping.** The business-language name for the Cognition Ledger's approach: value stream mapping retooled for an age when AI can do thinking work, with every freed hour followed to the P&L. Its method is Cognitive Value Stream Mapping (CVSM).
 
+**Attention residue.** The part of a person's attention that stays behind on a task they switched away from before finishing it, making them worse at the next task. The hidden cost of running many threads and agents at once (Appendix F).
+
 **Autonomous cognition.** Thinking work done by a system that chooses its own steps toward a goal, within limits, usually started by an event. Today its main form is the AI agent.
 
 **Autonomy Index.** The average of the four autonomy scores (A1 to A4) in the Sort Score: what starts the work, how fixed the path is, how many systems it touches, and whether it must run unattended. At 3.0 or higher, the recommendation is an agent.
@@ -49,6 +51,8 @@ Every term the Cognition Ledger uses, in alphabetical order. Where a term has a 
 **Build cost.** The one-time cost to design, build, test and pilot a Skill, agent or automation.
 
 **Building (status).** A ledger status meaning the idea is being built and tested on real cases. Nothing enters it without a draft Hour Budget.
+
+**Busier paradox.** The common experience that AI makes each task faster while the workday feels heavier, because freed time is refilled with more work and the easy minutes that used to be recovery are gone (Appendix F).
 
 **Cognition Index.** The average of the three cognition scores (C1 to C3): how much judgment the work needs, how unstructured its inputs are, and how much cases differ. Below 2.0, the work doesn't need AI.
 
@@ -72,6 +76,8 @@ Every term the Cognition Ledger uses, in alphabetical order. Where a term has a 
 
 **Cut.** The lever that stops paying for something: overtime, temps, contractors, an outsourced service. Lands on operating expense; priced at the rate of what you stop paying for; proved by a canceled contract or purchase order.
 
+**Daily Judgment Budget.** Five rules for people whose job has become directing AI rather than doing the work: count the calls only you can make, spend your best hours on them, turn repeated calls into rules or Skills, cap your open threads, and batch the checking while protecting breaks (Appendix F).
+
 **Days sales outstanding (DSO).** The average number of days customers take to pay after they are invoiced. Every day removed frees cash equal to a day of revenue.
 
 **Error rate.** The share of units that need correction downstream. Measured where the work lands, not where it is done.
@@ -93,6 +99,8 @@ Every term the Cognition Ledger uses, in alphabetical order. Where a term has a 
 **Intake (status).** The first ledger status: an idea logged with its unit of work, trigger and output, not yet scored.
 
 **Invest.** The lever that sends hours to a funded strategic project with its own business case and owner. Its value is booked in that project's case, not in the ledger.
+
+**Jagged frontier.** The invisible, uneven boundary between tasks AI does well and similar-looking tasks it does badly. Knowing which side a task is on is the most valuable judgment in AI-heavy work (Appendix F).
 
 **Keep human, AI assists.** The Sort Score result when the Risk Index is 4.5 or higher: AI researches and drafts, a person decides and acts.
 

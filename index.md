@@ -161,6 +161,11 @@ Every Cognition Ledger formula worked through on the Brightwater numbers.
 Plain-language definitions of every term in the book.
 :::
 
+:::{grid-item-card} Appendix F: The Busier Paradox
+:link: ./chapters/appendix-f-busier-paradox.md
+Why AI makes knowledge workers busier, and how to budget judgment.
+:::
+
 % GRID_PLACEHOLDER
 
 ::::
