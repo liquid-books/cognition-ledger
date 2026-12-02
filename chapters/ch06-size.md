@@ -1,6 +1,7 @@
 ---
 title: "Chapter 6: Size: The Three Numbers Every Automation Owes You"
 short_title: "Size"
+subtitle: "Guesses understate the work and demos overstate the gain. Only measured numbers survive the CFO."
 label: ch-06-size
 description: "Time, money and quality, measured on real units: baselines, loaded rate, theoretical value, build and run cost, payback and cost of poor quality."
 tags: [cognition-ledger, ai, business, chapter]

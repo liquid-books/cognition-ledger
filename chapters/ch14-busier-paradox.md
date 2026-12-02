@@ -1,12 +1,13 @@
 ---
-title: "Appendix F: The Busier Paradox"
+title: "Chapter 14: The Busier Paradox"
 short_title: "The Busier Paradox"
-label: app-f-busier-paradox
+subtitle: "Every task gets faster and every day gets heavier. The psychological future of work, and what leaders can do about it."
+label: ch-14-busier-paradox
 description: "Why AI makes knowledge workers busier, how the kind of thinking is changing, and the Daily Judgment Budget."
-tags: [cognition-ledger, ai, business, appendix, future-of-work]
+tags: [cognition-ledger, ai, business, chapter, future-of-work]
 ---
 
-# Appendix F: The Busier Paradox: The Psychological Future of Work
+# Chapter 14: The Busier Paradox
 
 :::{figure} ../images/appF-infographic.png
 :label: fig-appF-infographic
@@ -27,7 +28,7 @@ Her laptop had six tabs open. Two agents were waiting for her to approve somethi
 
 She typed a note to herself before she closed the laptop: "Why does saving time feel like this?"
 
-The other appendices in this book are tools: a one-page ledger, a worksheet, a template, the formulas, a glossary. This one is different. It is about what the tools are doing to the people who use them. Because if you run the method in this book well, you will free thousands of hours, and the people whose hours you freed will tell you, honestly, that they have never worked harder. They won't be wrong. This appendix explains why, what the research says so far, and what a leader can do about it.
+Every other chapter in this book is about the hours: where they hide, how to free them, and how to bank them. This one is about the people inside those hours. If you run the method in this book well, you will free thousands of hours, and the people whose hours you freed will tell you, honestly, that they have never worked harder. They won't be wrong. This chapter explains why, what the research says so far, and what a leader can do about it.
 
 ## The Paradox Is Real
 
@@ -45,7 +46,7 @@ One engineer put it plainly: "You had thought that maybe, oh, because you could 
 :width: 100%
 :align: center
 
-Figure F.1: The busier paradox. Each task takes less time, and the day feels heavier. Both are true at once, and the rest of this appendix is about why.
+Figure 14.1: The busier paradox. Each task takes less time, and the day feels heavier. Both are true at once, and the rest of this chapter is about why.
 :::
 
 That was one company, watched closely. The widest view so far comes from Denmark. Economists Anders Humlum and Emilie Vestergaard linked surveys of about 25,000 workers in 11 occupations to national payroll records covering 7,000 workplaces. Their headline is the one this whole book predicts: AI chatbots had, so far, essentially no effect on earnings or recorded hours. The time savings were real but modest, about 2.8% of work hours on average. And when people did save time, very little of it turned into rest. Around 80% of users said they put the saved time into other work tasks. Fewer than one in ten said it went to breaks or leisure. And 17% of users said the tools had created new work for them, most commonly the work of fitting AI into how they already worked.
@@ -56,7 +57,7 @@ That was one company, watched closely. The widest view so far comes from Denmark
 :width: 100%
 :align: center
 
-Figure F.2: Where the saved time went, in a national study of Danish workers. Almost none of it became rest. Much of it became more work, and some of the work was new.
+Figure 14.2: Where the saved time went, in a national study of Danish workers. Almost none of it became rest. Much of it became more work, and some of the work was new.
 :::
 
 If you have read Chapter 2, none of this should surprise you. Freed time doesn't sit still. Parkinson's law collects it. What Chapter 2 didn't say, because it was about money, is what that collected time feels like from the inside. From the inside, it doesn't feel like slack. It feels like pressure.
@@ -69,7 +70,7 @@ There is an old name for this pattern. In 1865 the economist William Stanley Jev
 :width: 100%
 :align: center
 
-Figure F.3: The intensification loop the Berkeley researchers described. No one decides to make work heavier. Each step is reasonable, and the loop does the rest.
+Figure 14.3: The intensification loop the Berkeley researchers described. No one decides to make work heavier. Each step is reasonable, and the loop does the rest.
 :::
 
 So the paradox is real, and it is not a personal failing. But "the time got used" only explains why you're busy. It doesn't explain why you're tired. For that, you need to look at which minutes AI took.
@@ -92,7 +93,7 @@ What's left on the plate is all chewing.
 :width: 100%
 :align: center
 
-Figure F.4: The breathers. The easy work AI removes was also where people recovered. Take it out and the same amount of hard work arrives with no gaps.
+Figure 14.4: The breathers. The easy work AI removes was also where people recovered. Take it out and the same amount of hard work arrives with no gaps.
 :::
 
 This is not a new discovery, just a new setting for an old one. In 1983 the engineering psychologist Lisanne Bainbridge wrote a short paper called "Ironies of Automation" about factories and control rooms. Its argument has aged remarkably well. When designers automate a process, she wrote, they automate the parts they know how to automate, which leaves the human operator with "the tasks which the designer cannot think how to automate." In other words, the hard parts, the strange cases and the exceptions. Automation, she warned, "may expand rather than eliminate problems with the human operator."
@@ -105,7 +106,7 @@ She saw two more ironies that matter here. First, the human is now asked to watc
 :width: 100%
 :align: center
 
-Figure F.5: Three ironies from 1983 that every AI program in an office is about to rediscover. They are not reasons to stop automating. They are reasons to design the human's job on purpose.
+Figure 14.5: Three ironies from 1983 that every AI program in an office is about to rediscover. They are not reasons to stop automating. They are reasons to design the human's job on purpose.
 :::
 
 Replace "control room" with "inbox full of agent drafts" and Bainbridge could have written this last year. The person approving a hundred AI-written collection emails is the operator watching the dial. The analyst who stopped building credit memos by hand is the operator whose skill is fading. The irony isn't that AI fails. It's that the better it works, the harder the human's remaining job becomes.
@@ -126,7 +127,7 @@ Wider and denser multiply. Here is an illustrative version, using made-up but pl
 :width: 100%
 :align: center
 
-Figure F.6: Wider times denser. More projects, and more decisions per project, multiply. The illustrative numbers are Brightwater's; the shape is everyone's.
+Figure 14.6: Wider times denser. More projects, and more decisions per project, multiply. The illustrative numbers are Brightwater's; the shape is everyone's.
 :::
 
 Wider has a hidden cost, and it has a name. In 2009 the organizational researcher Sophie Leroy studied what happens when people switch from one task to another before the first one is finished. Their attention doesn't fully come with them. Part of it stays behind, still turning over the unfinished thing. She called it **attention residue**, and she found it made people worse at the next task. Every open loop you leave is a small tax on whatever you do next.
@@ -139,7 +140,7 @@ Now picture a day with six projects and two agents running in the background, ea
 :width: 100%
 :align: center
 
-Figure F.7: Attention residue. Part of your mind stays with every task you leave unfinished. Run enough parallel threads and very little of you arrives at the one in front of you.
+Figure 14.7: Attention residue. Part of your mind stays with every task you leave unfinished. Run enough parallel threads and very little of you arrives at the one in front of you.
 :::
 
 There is a sharp detail in an older study that explains why this is so easy to miss. In 2008 Gloria Mark and her colleagues interrupted people while they worked on email tasks. The interrupted people finished faster, and the quality of their work was no worse. On paper, interruption looked free. But they reported more stress, more frustration, more time pressure and more effort, and the effect showed up after only twenty minutes. The output looked fine. The cost had moved into the person.
@@ -158,7 +159,7 @@ In 2025, a team from Microsoft Research and Carnegie Mellon, led by Hao-Ping Lee
 :width: 100%
 :align: center
 
-Figure F.8: Where the thinking goes. The effort doesn't disappear. It moves from making the answer to judging it, fitting it and owning it.
+Figure 14.8: Where the thinking goes. The effort doesn't disappear. It moves from making the answer to judging it, fitting it and owning it.
 :::
 
 Verifying, integrating and stewarding are real work. They are also a strange kind of work, because they are hard to see, hard to measure and hard to feel finished with. When you write a memo yourself, you know when it's done. When you review a memo an AI wrote, you are never quite sure you caught everything.
@@ -171,7 +172,7 @@ They are also hard to judge from the inside. In 2025 the research group METR ran
 :width: 100%
 :align: center
 
-Figure F.9: Felt speed and real speed. In one careful trial, people were sure AI had sped them up while it had slowed them down. Feelings are not a measurement, which is why Chapter 9 insists on proof.
+Figure 14.9: Felt speed and real speed. In one careful trial, people were sure AI had sped them up while it had slowed them down. Feelings are not a measurement, which is why Chapter 9 insists on proof.
 :::
 
 There is a second reason judgment gets harder, and it comes from a study of 758 consultants at Boston Consulting Group, led by Fabrizio Dell'Acqua. On tasks the AI handled well, consultants using it finished about 12% more tasks, about 25% faster, at noticeably higher quality. But on a task chosen to sit just outside what the AI could do well, consultants using AI were 19 percentage points less likely to get the right answer than those working without it. The researchers called the boundary a **jagged technological frontier**: AI is excellent at some tasks and quietly wrong at others that look just as easy, and the edge between them is invisible.
@@ -182,7 +183,7 @@ There is a second reason judgment gets harder, and it comes from a study of 758 
 :width: 100%
 :align: center
 
-Figure F.10: The jagged frontier. The most valuable judgment in an AI-heavy job is knowing which side of the line a task is on, and the line is never drawn for you.
+Figure 14.10: The jagged frontier. The most valuable judgment in an AI-heavy job is knowing which side of the line a task is on, and the line is never drawn for you.
 :::
 
 Put the two together and you have the new mental job. It is no longer mostly doing the work. It is deciding, again and again, whether the work in front of you can be trusted, on a map where the safe and unsafe ground look the same.
@@ -203,14 +204,14 @@ Look closely and the conductor's job breaks into five mental jobs. **Frame**: de
 :width: 100%
 :align: center
 
-Figure F.11: From craftsman to conductor. The making goes to Skills and agents. What's left is five kinds of judgment, and none of them is easy.
+Figure 14.11: From craftsman to conductor. The making goes to Skills and agents. What's left is five kinds of judgment, and none of them is easy.
 :::
 
 This is where the tools in this book come back in, because they are not only the cause of the problem. They are part of the fix. A Skill is a way of deciding once. When Sam Whitfield packages Brightwater's credit memo rules into a Skill, he is taking a judgment that Lena Ortiz used to make every time and making it a rule, so she only has to judge the exceptions. A good Skill doesn't just save keystrokes. It saves decisions. An agent works the other way. Every checkpoint you put in an agent's job, every "ask a human before you do this", is a call on someone's judgment. Chapter 12 said to put the human where the errors compound. That is still right. But every checkpoint costs someone a decision, and you should design them knowing that.
 
 ## Your Judgment Has a Budget
 
-If you've noticed that the scarce thing in your day is no longer time, you've noticed the most important idea in this appendix.
+If you've noticed that the scarce thing in your day is no longer time, you've noticed the most important idea in this chapter.
 
 **The scarce resource is no longer hours. It's judgment per day.**
 
@@ -224,7 +225,7 @@ You may have heard that willpower is like a battery, and every decision drains i
 :width: 100%
 :align: center
 
-Figure F.12: What the research supports and what it doesn't. The case for a judgment budget rests on attention, switching and vigilance, not on the willpower battery.
+Figure 14.12: What the research supports and what it doesn't. The case for a judgment budget rests on attention, switching and vigilance, not on the willpower battery.
 :::
 
 What does hold up is enough to act on. Switching leaves residue. Interruptions raise stress even when the output looks fine. Watching a system where little happens fades within about half an hour. Trusting the tool too much quietly switches critical thinking off. None of that needs a battery. It just needs the honest observation that your best thinking happens in limited windows, and that how you spend those windows matters more than how many hours you log.
@@ -247,7 +248,7 @@ So treat judgment the way this book treats hours: as something you budget on pur
 :width: 100%
 :align: center
 
-Figure F.13: The Daily Judgment Budget. Hours are the old constraint. Good decisions per day are the new one, and they can be planned just like a budget.
+Figure 14.13: The Daily Judgment Budget. Hours are the old constraint. Good decisions per day are the new one, and they can be planned just like a budget.
 :::
 
 The Berkeley researchers came to almost the same place. Their advice to companies was to build what they called an AI practice: deliberate pauses before big decisions, sequencing work instead of reacting to every ping, and protected time with other people. Their summary is worth keeping on a card: "AI makes it easier to do more, but harder to stop."
@@ -268,7 +269,7 @@ The third is to design human jobs on purpose, the way Bainbridge asked engineers
 :width: 100%
 :align: center
 
-Figure F.14: Two ledgers. This book taught you to keep the first. The future of work asks you to keep the second as well.
+Figure 14.14: Two ledgers. This book taught you to keep the first. The future of work asks you to keep the second as well.
 :::
 
 Priya, for what it's worth, did something about her Tuesday night. She counted. Over a week, she listed every decision that came to her, and sorted them into calls only she could make, calls that were really the same call repeated, and calls that existed only because an agent had been set up to ask. The second pile went to Sam as three new rules for the existing Skills. The third pile went back to the agents' designs, with fewer checkpoints in the places where errors don't compound. She closed two of her six projects and handed one to a manager who wanted it. What was left was hard, and it was hers, and it fit in the hours she had.

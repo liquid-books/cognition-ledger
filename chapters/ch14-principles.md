@@ -1,6 +1,7 @@
 ---
 title: "Closing: The Ten Principles of the Cognition Ledger"
 short_title: "The Ten Principles"
+subtitle: "The tools change every year. These ten rules don't."
 label: ch-14-principles
 description: "The ten rules of the Cognition Ledger as principles, then the first 90 days for the CEO, CFO, manager and data scientist."
 tags: [cognition-ledger, ai, business, chapter]

@@ -63,77 +63,82 @@ Four values for the age of cheap thinking: banked hours over saved hours, redesi
 
 :::{grid-item-card} Introduction: The \$1.5 Million Nobody Can Find
 :link: ./chapters/ch00b-introduction.md
-Two hundred people each save four hours a week with AI, the slide says 1.5 million dollars, and next year's P&L does not move. Why, and how to read this book by role.
+AI didn't fail. Nobody gave the hours a job.
 :::
 
 :::{grid-item-card} Chapter 1: Muscle, Then Mind
 :link: ./chapters/ch01-muscle-then-mind.md
-Factories bolted electric motors where the steam engine stood and waited decades for the gain. We are bolting AI onto the old org chart now.
+We automated muscle first and waited forty years for the payoff. Now we're automating the mind and making the same mistake.
 :::
 
 :::{grid-item-card} Chapter 2: AI Saves Time, Not Money
 :link: ./chapters/ch02-ai-saves-time-not-money.md
-Freed hours evaporate into longer emails, meetings and polish. A saved hour with no destination is worth zero, and closing that gap is a management job.
+Every hour AI saves you is worth exactly zero until someone gives it a job.
 :::
 
 :::{grid-item-card} Chapter 3: Your Office Is a Factory You Can't See
 :link: ./chapters/ch03-office-factory.md
-Value stream mapping for knowledge work: follow one quote, two days to the customer and minutes of real work. AI's biggest prize is often the waiting.
+Two days to the customer, twenty-two minutes of real work. AI's biggest prize is the waiting.
 :::
 
 :::{grid-item-card} Chapter 4: Map: Don't Automate the Mess
 :link: ./chapters/ch04-map.md
-The eight cognitive wastes, value-adding versus necessary versus pure waste, and the order that matters: delete, simplify, then automate.
+Automate a mess and you get a faster, cheaper mess. Delete first, then automate.
 :::
 
 :::{grid-item-card} Chapter 5: Sort: The Most Exciting Idea in the Room Doesn't Need AI
 :link: ./chapters/ch05-sort.md
-Plain automation, packaged expertise (a Skill), a digital worker (an agent) or keep it human: the Sort Score and the decision rule.
+Plain software, a Skill, an agent or a person? The simplest thing that works usually wins.
 :::
 
 :::{grid-item-card} Chapter 6: Size: The Three Numbers Every Automation Owes You
 :link: ./chapters/ch06-size.md
-Time, money and quality, measured on real units: baselines, loaded rate, theoretical value, build and run cost, payback and cost of poor quality.
+Guesses understate the work and demos overstate the gain. Only measured numbers survive the CFO.
 :::
 
 :::{grid-item-card} Chapter 7: Ship: Hire Your Digital Worker Like an Employee
 :link: ./chapters/ch07-ship.md
-Write the agent's job description, pilot on twenty real cases, measure new minutes and error rates, and start with the simplest pattern that works.
+If you can't write its job description, it isn't ready to hire.
 :::
 
 :::{grid-item-card} Chapter 8: Bank: Give Every Hour a Job
 :link: ./chapters/ch08-bank.md
-The Hour Budget and its six levers (Cut, Avoid, Grow, Fix, Speed, Invest): every freed hour gets a P&L line, an owner and a date, or it shows as Leak.
+Decide where the freed hours go before you build, or they'll leak away after you ship.
 :::
 
 :::{grid-item-card} Chapter 9: Prove: It Isn't Savings Until Finance Says So
 :link: ./chapters/ch09-prove.md
-Theoretical, projected banked and realized value, never added together: the verification protocol and the realization rate.
+The only savings number that counts is the one your CFO will sign.
 :::
 
 :::{grid-item-card} Chapter 10: Keep the Books Open
 :link: ./chapters/ch10-keep-the-books-open.md
-The ledger as a living board: statuses from Intake to Realized, WIP limits, a weekly, monthly and quarterly rhythm, the AI Value Office, kill and park.
+Starting ten AI projects and finishing none is the most expensive hobby in business.
 :::
 
 :::{grid-item-card} Chapter 11: The Conversation Everyone Is Avoiding
 :link: ./chapters/ch11-the-conversation.md
-People and jobs: bank through Avoid first, tell people early, free unused judgment, and plan the workforce on purpose.
+Everyone is quietly asking if their job is going away. Silence hands the answer to whoever tells the worst story.
 :::
 
 :::{grid-item-card} Chapter 12: When the Machines Start Talking to Each Other
 :link: ./chapters/ch12-machines-talking.md
-Whole value streams run by many digital workers: Little's law, handoffs, compounding error and where to put the human checkpoints.
+Five steps at 95% accuracy make a 77% process. Put the people where the errors compound.
 :::
 
 :::{grid-item-card} Chapter 13: The Companies That Can Only Exist Now
 :link: ./chapters/ch13-companies-that-can-only-exist-now.md
-Cheap muscle created new kinds of business. Cheap cognition does too: outcome pricing, productised services and selling your own know-how.
+When thinking costs almost nothing, you stop selling hours and start selling outcomes.
+:::
+
+:::{grid-item-card} Chapter 14: The Busier Paradox
+:link: ./chapters/ch14-busier-paradox.md
+Every task gets faster and every day gets heavier. The psychological future of work, and what leaders can do about it.
 :::
 
 :::{grid-item-card} Closing: The Ten Principles of the Cognition Ledger
 :link: ./chapters/ch14-principles.md
-The ten rules of the Cognition Ledger as principles, then the first 90 days for the CEO, CFO, manager and data scientist.
+The tools change every year. These ten rules don't.
 :::
 
 :::{grid-item-card} Appendix A: The Cognition Ledger on One Page
@@ -159,11 +164,6 @@ Every Cognition Ledger formula worked through on the Brightwater numbers.
 :::{grid-item-card} Appendix E: Glossary
 :link: ./chapters/appendix-e-glossary.md
 Plain-language definitions of every term in the book.
-:::
-
-:::{grid-item-card} Appendix F: The Busier Paradox
-:link: ./chapters/appendix-f-busier-paradox.md
-Why AI makes knowledge workers busier, and how to budget judgment.
 :::
 
 % GRID_PLACEHOLDER

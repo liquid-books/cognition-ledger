@@ -1,6 +1,7 @@
 ---
 title: "Chapter 9: Prove: It Isn't Savings Until Finance Says So"
 short_title: "Prove"
+subtitle: "The only savings number that counts is the one your CFO will sign."
 label: ch-09-prove
 description: "Theoretical, projected banked and realized value, never added together: the verification protocol and the realization rate."
 tags: [cognition-ledger, ai, business, chapter]

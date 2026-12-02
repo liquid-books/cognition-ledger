@@ -1,6 +1,7 @@
 ---
 title: "Introduction: The $1.5 Million Nobody Can Find"
 short_title: "Introduction"
+subtitle: "AI didn't fail. Nobody gave the hours a job."
 label: ch-00b-introduction
 description: "Two hundred people each save four hours a week with AI, the slide says 1.5 million dollars, and next year's P&L does not move. Why, and how to read this book by role."
 tags: [cognition-ledger, ai, business, front-matter]
@@ -155,7 +156,7 @@ This is not a buyer's guide, a prompt cookbook or a forecast about which compani
 
 Think of the Cognition Ledger as AI Value Stream Mapping with a finance department attached. It has six moves, and Part II gives each its own chapter. **Map** the work before you touch it, because automating a mess just gives you a faster mess. **Sort** each task into plain automation, packaged expertise, a digital worker, or a person's job. **Size** what each change is worth in time, money and quality, measured on real work rather than guessed. **Ship** it the way you would hire an employee, with a job description and a trial period. **Bank** every freed hour by giving it a destination before you build. And **Prove** the result, because nothing counts as savings until finance says so.
 
-Part I, the three chapters right after this one, explains why the money vanishes in the first place: what a century-old story about electric motors teaches us about AI, why freed time evaporates, and why the biggest prize in office work is usually hiding in the waiting rather than the work. Part III is about leading the shift: running the ledger as a living board, the conversation about people and jobs that most AI programs avoid, what happens when many digital workers run a whole process together, and the new kinds of companies that cheap thinking makes possible.
+Part I, the three chapters right after this one, explains why the money vanishes in the first place: what a century-old story about electric motors teaches us about AI, why freed time evaporates, and why the biggest prize in office work is usually hiding in the waiting rather than the work. Part III is about leading the shift: running the ledger as a living board, the conversation about people and jobs that most AI programs avoid, what happens when many digital workers run a whole process together, the new kinds of companies that cheap thinking makes possible, and why the people whose hours you freed may feel busier than ever.
 
 The book is short on purpose. Each chapter carries one big idea, a few numbers you can check, and a section called Monday Morning that tells you what to do next.
 
@@ -167,7 +168,7 @@ If you're a **CEO**, your question is whether AI is changing how your company co
 
 If you're a **CFO**, your question is Marcus Bell's: where is the money, exactly? Read Chapter 2 for the mechanism of the leak, Chapter 6 for how to size value the way finance would, Chapter 8 for the Hour Budget that assigns every hour to a P&L line, and Chapter 9 for the verification discipline that lets you sign a number without wincing.
 
-If you're a **manager** who owns a team or a process, your question is where your people's hours actually go. Read Chapter 3 to see your office as the factory it really is, Chapter 4 to find the waste before anyone automates it, Chapter 8 to give freed hours a job, and Chapter 10 to run the whole thing week by week.
+If you're a **manager** who owns a team or a process, your question is where your people's hours actually go. Read Chapter 3 to see your office as the factory it really is, Chapter 4 to find the waste before anyone automates it, Chapter 8 to give freed hours a job, Chapter 10 to run the whole thing week by week, and Chapter 14 to keep your best people from drowning in the hours you freed.
 
 If you're a **data scientist** or a builder, your question is what you should build and how it will be judged. Read Chapter 5 for the sorting method, Chapter 6 for the three numbers every automation owes you, Chapter 7 for building and piloting Skills and agents, and Chapter 12 for what changes when they start handing work to each other.
 

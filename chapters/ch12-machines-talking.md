@@ -1,6 +1,7 @@
 ---
 title: "Chapter 12: When the Machines Start Talking to Each Other"
 short_title: "Machines Talking"
+subtitle: "Five steps at 95% accuracy make a 77% process. Put the people where the errors compound."
 label: ch-12-machines-talking
 description: "Whole value streams run by many digital workers: Little's law, handoffs, compounding error and where to put the human checkpoints."
 tags: [cognition-ledger, ai, business, chapter]

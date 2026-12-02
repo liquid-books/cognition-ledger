@@ -41,6 +41,10 @@ jobs:
           myst build --pdf --typst --all || echo "PDF export skipped"
           mkdir -p _build/html/exports
           find _build/exports -name "*.pdf" -exec cp {} _build/html/exports/ \; || true
+      - name: Redirect the old Appendix F address to Chapter 14
+        run: |
+          mkdir -p _build/html/appendix-f-busier-paradox
+          printf '%s\n' '<!doctype html><html lang="en"><head><meta charset="utf-8"><title>The Busier Paradox is now Chapter 14</title><link rel="canonical" href="../ch14-busier-paradox/"><meta http-equiv="refresh" content="0; url=../ch14-busier-paradox/"></head><body><p>The Busier Paradox is now <a href="../ch14-busier-paradox/">Chapter 14</a>.</p></body></html>' > _build/html/appendix-f-busier-paradox/index.html
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

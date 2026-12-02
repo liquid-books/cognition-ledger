@@ -1,6 +1,7 @@
 ---
 title: "Chapter 7: Ship: Hire Your Digital Worker Like an Employee"
 short_title: "Ship"
+subtitle: "If you can't write its job description, it isn't ready to hire."
 label: ch-07-ship
 description: "Write the agent's job description, pilot on twenty real cases, measure new minutes and error rates, and start with the simplest pattern that works."
 tags: [cognition-ledger, ai, business, chapter]

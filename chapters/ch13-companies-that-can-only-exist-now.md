@@ -1,6 +1,7 @@
 ---
 title: "Chapter 13: The Companies That Can Only Exist Now"
 short_title: "Companies That Can Only Exist Now"
+subtitle: "When thinking costs almost nothing, you stop selling hours and start selling outcomes."
 label: ch-13-companies-that-can-only-exist-now
 description: "Cheap muscle created new kinds of business. Cheap cognition does too: outcome pricing, productised services and selling your own know-how."
 tags: [cognition-ledger, ai, business, chapter]

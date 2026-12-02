@@ -1,6 +1,7 @@
 ---
 title: "Chapter 8: Bank: Give Every Hour a Job"
 short_title: "Bank"
+subtitle: "Decide where the freed hours go before you build, or they'll leak away after you ship."
 label: ch-08-bank
 description: "The Hour Budget and its six levers (Cut, Avoid, Grow, Fix, Speed, Invest): every freed hour gets a P&L line, an owner and a date, or it shows as Leak."
 tags: [cognition-ledger, ai, business, chapter]

@@ -1,6 +1,7 @@
 ---
 title: "Chapter 11: The Conversation Everyone Is Avoiding"
 short_title: "The Conversation"
+subtitle: "Everyone is quietly asking if their job is going away. Silence hands the answer to whoever tells the worst story."
 label: ch-11-the-conversation
 description: "People and jobs: bank through Avoid first, tell people early, free unused judgment, and plan the workforce on purpose."
 tags: [cognition-ledger, ai, business, chapter]

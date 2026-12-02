@@ -1,6 +1,7 @@
 ---
 title: "Chapter 5: Sort: The Most Exciting Idea in the Room Doesn't Need AI"
 short_title: "Sort"
+subtitle: "Plain software, a Skill, an agent or a person? The simplest thing that works usually wins."
 label: ch-05-sort
 description: "Plain automation, packaged expertise (a Skill), a digital worker (an agent) or keep it human: the Sort Score and the decision rule."
 tags: [cognition-ledger, ai, business, chapter]

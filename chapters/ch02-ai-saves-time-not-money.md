@@ -1,6 +1,7 @@
 ---
 title: "Chapter 2: AI Saves Time, Not Money"
 short_title: "AI Saves Time, Not Money"
+subtitle: "Every hour AI saves you is worth exactly zero until someone gives it a job."
 label: ch-02-ai-saves-time-not-money
 description: "Freed hours evaporate into longer emails, meetings and polish. A saved hour with no destination is worth zero, and closing that gap is a management job."
 tags: [cognition-ledger, ai, business, chapter]

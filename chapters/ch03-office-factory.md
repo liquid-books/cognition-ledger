@@ -1,6 +1,7 @@
 ---
 title: "Chapter 3: Your Office Is a Factory You Can't See"
 short_title: "Your Office Is a Factory You Can't See"
+subtitle: "Two days to the customer, twenty-two minutes of real work. AI's biggest prize is the waiting."
 label: ch-03-office-factory
 description: "Value stream mapping for knowledge work: follow one quote, two days to the customer and minutes of real work. AI's biggest prize is often the waiting."
 tags: [cognition-ledger, ai, business, chapter]

@@ -70,6 +70,8 @@ project:
           title: "Chapter 12: When the Machines Start Talking to Each Other"
         - file: chapters/ch13-companies-that-can-only-exist-now.md
           title: "Chapter 13: The Companies That Can Only Exist Now"
+        - file: chapters/ch14-busier-paradox.md
+          title: "Chapter 14: The Busier Paradox"
 
     - title: "Closing"
       children:
@@ -88,8 +90,6 @@ project:
           title: "Appendix D: The Formulas, Worked Through"
         - file: chapters/appendix-e-glossary.md
           title: "Appendix E: Glossary"
-        - file: chapters/appendix-f-busier-paradox.md
-          title: "Appendix F: The Busier Paradox"
 
 site:
   template: book-theme

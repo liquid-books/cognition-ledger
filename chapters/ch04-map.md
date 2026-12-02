@@ -1,6 +1,7 @@
 ---
 title: "Chapter 4: Map: Don't Automate the Mess"
 short_title: "Map"
+subtitle: "Automate a mess and you get a faster, cheaper mess. Delete first, then automate."
 label: ch-04-map
 description: "The eight cognitive wastes, value-adding versus necessary versus pure waste, and the order that matters: delete, simplify, then automate."
 tags: [cognition-ledger, ai, business, chapter]

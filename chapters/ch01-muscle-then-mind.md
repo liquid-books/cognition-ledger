@@ -1,6 +1,7 @@
 ---
 title: "Chapter 1: Muscle, Then Mind"
 short_title: "Muscle, Then Mind"
+subtitle: "We automated muscle first and waited forty years for the payoff. Now we're automating the mind and making the same mistake."
 label: ch-01-muscle-then-mind
 description: "Factories bolted electric motors where the steam engine stood and waited decades for the gain. We are bolting AI onto the old org chart now."
 tags: [cognition-ledger, ai, business, chapter]

@@ -1,6 +1,7 @@
 ---
 title: "Chapter 10: Keep the Books Open"
 short_title: "Keep the Books Open"
+subtitle: "Starting ten AI projects and finishing none is the most expensive hobby in business."
 label: ch-10-keep-the-books-open
 description: "The ledger as a living board: statuses from Intake to Realized, WIP limits, a weekly, monthly and quarterly rhythm, the AI Value Office, kill and park."
 tags: [cognition-ledger, ai, business, chapter]
